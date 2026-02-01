@@ -1,0 +1,318 @@
+*{
+    box-sizing: border-box;
+}
+
+
+body{
+    background: #fafafa;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #262626;
+}
+
+
+.login-container{
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 20px;
+}
+
+
+.insta-logo{
+    margin: 12px 0 8px; /* reduced top and bottom spacing to tighten gap */
+}
+
+.ig-logo{
+    width: 180px;
+    height: 90px;
+    display: block;
+    object-fit: contain;
+}
+
+
+.login-box{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid lightgray;
+    padding: 15px 30px;
+    background-color: white;
+    border-radius: 0px;
+    width: 360px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+.input-box{
+    width: 100%;
+    margin-top: 6px; /* slightly reduced to bring inputs closer to logo */
+}
+
+.input-box input{
+    width: 100%;
+    padding: 9px 10px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    background: rgb(250, 250, 250);
+    color: #111;
+    font-size: 13px;
+}
+
+
+.login-btn-box{
+    width: 100%;
+    margin-top: 10px;
+}
+
+.login-btn{
+    width: 100%;
+    padding: 9px;
+    margin-bottom: 6px;
+    background: #0095f6;
+    color: #fff;
+    border: none;
+    border-radius: 9px;
+    font-weight: 300;
+    cursor: pointer;
+}
+
+
+.divider{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    width: 100%;
+    margin: 15px 0;
+}
+
+.divider span{
+    flex: 1;
+    height: 1px;
+    background-color: #ddd;
+}
+
+.divider p{
+    margin: 0;
+    font-size: 12px;
+    font-weight: 600;
+    color: #8e8e8e;
+    white-space: nowrap;
+}
+
+
+.fb-login{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    padding: 8px 10px;
+    margin-top: 10px;
+    color: #385185;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.fb-login img{
+    width: 18px;
+    height: 18px;
+    object-fit: contain;
+}
+
+
+.forgot{
+    color: #00376b;
+    font-size: 15px;
+    margin-top: 12px;
+    cursor: pointer;
+}
+
+
+.signup-box{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    border: 1px solid lightgray;
+    padding: 10px 0;
+    background-color: white;
+    width: 360px;
+    margin-top: 8px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+.signup-box span{
+    color:  #00376b;
+}
+
+
+.get-app{
+    font-size: 14px;
+    color: #00376b;
+    margin-top: 20px;
+    font-weight: 600;
+}
+
+.store{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.store img{
+    object-fit: contain;
+    cursor: pointer;
+    transition: opacity 0.3s ease;
+}
+
+.store img:hover{
+    opacity: 0.8;
+}
+
+.google-play-store{
+    width: 150px;
+    height: 44px;
+    object-fit: contain;
+}
+
+.microsoft-img{
+    width: 150px;
+    height: 44px;
+    object-fit: contain;
+    border-radius: 20px;
+}
+
+/* ===== FOOTER ===== */
+.footer{
+    width: 100%;
+    padding: 40px 20px;
+    text-align: center;
+    margin-top: 40px;
+    border-top: 1px solid #e5e5e5;
+}
+
+.footer-links{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.footer-links a{
+    color: #064179;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 400;
+}
+
+.footer-links a:hover{
+    text-decoration: underline;
+}
+
+.footer-copyright{
+    color: #8e8e8e;
+    font-size: 12px;
+    margin: 0;
+}
+
+
+@media (max-width: 480px) {
+    .ig-logo {
+        width: 140px;
+    }
+
+    .login-box {
+        width: 90%;
+        max-width: 360px;
+        padding: 15px 20px;
+    }
+
+    .signup-box {
+        width: 90%;
+        max-width: 360px;
+    }
+
+    .store {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .store img {
+        width: 100%;
+        max-width: 150px;
+    }
+}
+
+/* --- DARK MODE (MOBILE ONLY) --- */
+@media (max-width: 480px) and (prefers-color-scheme: dark) {
+    body {
+        background: #121212;
+        color: #e4e4e4;
+    }
+
+    .ig-logo {
+        filter: invert(1) brightness(1.1);
+    }
+
+    .login-box {
+        background-color: #1e1e1e;
+        border: 1px solid #333;
+        box-shadow: 0 6px 18px rgba(0,0,0,0.5);
+    }
+
+    .signup-box {
+        background-color: #1e1e1e;
+        border: 1px solid #333;
+        box-shadow: 0 6px 18px rgba(0,0,0,0.5);
+    }
+
+    .input-box input {
+        background: #2a2a2a;
+        border: 1px solid #444;
+        color: #e4e4e4;
+    }
+
+    .divider span {
+        background-color: #444;
+    }
+
+    .divider p {
+        color: #999;
+    }
+
+    .footer {
+        border-top: 1px solid #333;
+    }
+
+    .footer-copyright {
+        color: #999;
+    }
+
+    .footer-links a {
+        color: #5ba3d0;
+    }
+
+    .get-app {
+        color: #e4e4e4;
+    }
+
+    .forgot {
+        color: #5ba3d0;
+    }
+
+    .signup-box span {
+        color: #5ba3d0;
+    }
+}
+
+
+
